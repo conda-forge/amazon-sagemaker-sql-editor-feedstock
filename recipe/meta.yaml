@@ -52,6 +52,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - aws-jjyim
     - henrywa2
     - joshuatowner
     - aws-pavankks
