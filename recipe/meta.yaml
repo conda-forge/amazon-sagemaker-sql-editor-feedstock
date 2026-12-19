@@ -1,5 +1,5 @@
 {% set name = "amazon_sagemaker_sql_editor" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/amazon_sagemaker_sql_editor-{{ version }}.tar.gz
-  sha256: f6e2edee26c222a4716bc26139ac7564f3604f421526b65134e6f0c450172545
+  sha256: d563fae9d4bb47b2d4b73559fa063e8b457524cbb1a4c7eaeb38a34aecbd3593
 
 build:
   noarch: python
